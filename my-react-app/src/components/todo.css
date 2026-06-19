@@ -1,0 +1,269 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #26215C 0%, #534AB7 50%, #AFA9EC 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main Card */
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 2rem 1.75rem;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 20px 60px rgba(38, 33, 92, 0.3);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.header-icon {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #534AB7, #AFA9EC);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.icon-emoji {
+  font-size: 26px;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #26215C;
+}
+
+.header p {
+  font-size: 13px;
+  color: #7F77DD;
+  margin-top: 4px;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+.stat {
+  background: #EEEDFE;
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.stat-num {
+  font-size: 22px;
+  font-weight: 600;
+  color: #534AB7;
+}
+
+.stat-num.green {
+  color: #3B6D11;
+}
+
+.stat-num.red {
+  color: #E24B4A;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #7F77DD;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+/* Add Row */
+.add-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.25rem;
+}
+
+.add-row input {
+  flex: 1;
+  padding: 11px 14px;
+  border: 1.5px solid #CECBF6;
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+  color: #26215C;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.add-row input::placeholder {
+  color: #AFA9EC;
+}
+
+.add-row input:focus {
+  border-color: #534AB7;
+  box-shadow: 0 0 0 3px #EEEDFE;
+}
+
+.btn-add {
+  background: linear-gradient(135deg, #534AB7, #7F77DD);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.btn-add:hover {
+  opacity: 0.9;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #CECBF6, transparent);
+  margin-bottom: 1rem;
+}
+
+/* Task List */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.empty-icon {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 8px;
+  opacity: 0.5;
+}
+
+.empty p {
+  color: #AFA9EC;
+  font-size: 14px;
+}
+
+/* Task Card */
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1.5px solid #EEEDFE;
+  border-radius: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.task:hover {
+  border-color: #CECBF6;
+  box-shadow: 0 2px 12px rgba(83, 74, 183, 0.1);
+}
+
+.task input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #534AB7;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 14px;
+  color: #26215C;
+  word-break: break-word;
+}
+
+.task-title.done {
+  text-decoration: line-through;
+  color: #AFA9EC;
+}
+
+/* Edit Input */
+.edit-input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1.5px solid #534AB7;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  color: #26215C;
+  background: #ffffff;
+}
+
+/* Icon Buttons */
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 5px 6px;
+  border-radius: 8px;
+  line-height: 1;
+  transition: background 0.15s;
+  color: #7F77DD;
+}
+
+.icon-btn:hover {
+  background: #EEEDFE;
+  color: #534AB7;
+}
+
+.icon-btn.red {
+  color: #E24B4A;
+}
+
+.icon-btn.red:hover {
+  color: #A32D2D;
+  background: #FCEBEB;
+}
+
+.icon-btn.green {
+  color: #3B6D11;
+}
+
+.icon-btn.green:hover {
+  background: #EAF3DE;
+}
